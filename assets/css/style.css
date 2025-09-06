@@ -1,0 +1,73 @@
+/* تنظیمات کلی صفحه */
+body {
+  font-family: Tahoma, sans-serif;
+  background-color: #f2f5f9;
+  margin: 0;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* استایل فرم */
+form {
+  background-color: #ffffff;
+  padding: 20px;
+  margin: 20px 0;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  width: 300px;
+  text-align: center;
+}
+
+input[type="text"] {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+input[type="submit"] {
+  width: 100%;
+  padding: 10px;
+  margin-top: 12px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  background-color: #4caf50;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+input[type="submit"]:hover {
+  background-color: #45a049;
+}
+
+/* پلیر موزیک و ویدیو */
+audio, video {
+  margin: 15px 0;
+  width: 80%;
+  border-radius: 8px;
+  outline: none;
+}
+
+/* iframe */
+iframe {
+  margin-top: 20px;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  width: 90%;
+  height: 400px;
+}
+
+/* embed */
+embed {
+  margin-top: 20px;
+  width: 80%;
+  height: 200px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
